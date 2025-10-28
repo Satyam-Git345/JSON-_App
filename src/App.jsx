@@ -253,9 +253,8 @@ function App() {
 
   return (
     <div style={{
-      width: '100%',
+      width: '120%',
       height: '100vh',
-      background: isDark ? '#1a1a1a' : '#e8e8e8',
       fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
       padding: isMobile ? '10px' : '40px 60px',
       boxSizing: 'border-box',
